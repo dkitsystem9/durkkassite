@@ -1,0 +1,9 @@
+{
+  "client": {
+    "type": "react",
+    "build": "npm run build",
+    "start": "npm run dev",
+    "directory": "durkkassite/dist",
+    "plugin": "react"
+  }
+}
